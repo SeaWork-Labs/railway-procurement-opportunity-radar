@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "铁路招投标采购机会雷达"
+display_name_en: "Railway Tender & Procurement Opportunity Radar"
+short_description: "发现铁路建设与运营的招投标采购机会线索，按公告原文核验。"
+description: "发现铁路建设与运营领域的招投标采购机会线索：铁路线路轨道、桥隧站场与四电工程，机车车辆动车组、铁路信号通信、牵引供电接触网、铁路信息化调度、客运服务设施与运维检测；按公告原文核验采购主体、标的类型、车型与技术规格、金额口径与关键时间；默认全国近30个自然日第1页，分析默认近6个月有限样本，排除港口码头、机场场道、公路货运枢纽、城市轨道交通及铁路仅作背景的项目。"
+default_prompt: "使用 $railway-procurement-opportunity-radar 查询铁路建设与运营的招投标采购机会，默认全国近30个自然日第1页，按公告原文核验采购主体、标的类型与关键时间。"
+examples_zh:
+  - "查全国近30天铁路建设与运营招投标采购公告，先看第1页。"
+  - "查机车车辆动车组、铁路信号通信、牵引供电接触网与铁路信息化项目，区分货物、工程与服务。"
+  - "分析近6个月铁路采购公告的地区、标的类型和采购阶段分布，说明样本范围。"
+examples_en:
+  - "Find nationwide railway construction and operation tender notices from the past 30 days, starting with page one."
+  - "Find locomotive and EMU, railway signalling, traction power supply and railway IT projects, separating goods, construction and services."
+  - "Analyze the regional, subject-type and procurement-stage distribution of railway procurement notices over six months, stating the sample scope."
+interface:
+  display_name: "铁路招投标采购机会雷达"
+  short_description: "发现铁路建设与运营的招投标采购机会线索，按公告原文核验。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $railway-procurement-opportunity-radar 查找铁路建设与运营的招投标采购机会。"
